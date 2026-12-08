@@ -37,7 +37,7 @@ Each theme lives in `themes/<slug>/` as three files:
   whichever set the active GTK theme actually reads. Colors this palette has
   no semantic for (warning/success hues, etc.) are left alone.
 
-Current set: `gruber-darker`, `catppuccin-mocha`, `tokyo-night`, `nord`, `onedark`,
+Current set: `gruber-darker`, `catppuccin-mocha`, `catppuccin-frappe`, `tokyo-night`, `nord`, `onedark`,
 `rose-pine`, `gruvbox`.
 
 ### Adding a theme

@@ -1,0 +1,62 @@
+/* theme-picker: catppuccin-frappe — GTK named-color overrides.
+ * Loaded after the active theme's own gtk.css (or after Adwaita/Adwaita-dark
+ * for apps with no third-party theme), so these win the cascade for any
+ * widget/app that reads these variable names. Only colors this palette
+ * actually has semantics for are set; anything else (warning/success hues,
+ * icons, borders-radius, etc.) is left to the underlying theme. */
+
+/* classic GTK3 theme vars (used by e.g. Material-Black-Plum, most GTK3 themes) */
+@define-color theme_bg_color #303446;
+@define-color theme_base_color #414559;
+@define-color theme_fg_color #c6d0f5;
+@define-color theme_text_color #c6d0f5;
+@define-color theme_selected_bg_color #ca9ee6;
+@define-color insensitive_bg_color #414559;
+@define-color insensitive_base_color #414559;
+@define-color insensitive_fg_color #a5adce;
+@define-color theme_unfocused_bg_color #303446;
+@define-color theme_unfocused_base_color #414559;
+@define-color theme_unfocused_fg_color #a5adce;
+@define-color theme_unfocused_text_color #a5adce;
+@define-color theme_unfocused_selected_bg_color #ca9ee6;
+@define-color unfocused_insensitive_color #a5adce;
+@define-color borders #51576d;
+@define-color unfocused_borders #51576d;
+@define-color error_color #e78284;
+@define-color wm_title #c6d0f5;
+@define-color wm_unfocused_title #a5adce;
+@define-color wm_bg #303446;
+@define-color wm_unfocused_bg #303446;
+@define-color content_view_bg #414559;
+@define-color text_view_bg #414559;
+@define-color placeholder_text_color #a5adce;
+
+/* libadwaita (GTK4) named vars — accent_fg/destructive_fg/error_fg assume
+ * dark-on-accent contrast, which fits this theme set's pastel accents;
+ * revisit if a lighter theme is added. */
+@define-color window_bg_color #303446;
+@define-color window_fg_color #c6d0f5;
+@define-color view_bg_color #414559;
+@define-color view_fg_color #c6d0f5;
+@define-color headerbar_bg_color #303446;
+@define-color headerbar_fg_color #c6d0f5;
+@define-color headerbar_border_color #51576d;
+@define-color headerbar_backdrop_color #303446;
+@define-color headerbar_shade_color #51576d;
+@define-color card_bg_color #414559;
+@define-color card_fg_color #c6d0f5;
+@define-color card_shade_color #51576d;
+@define-color dialog_bg_color #303446;
+@define-color dialog_fg_color #c6d0f5;
+@define-color popover_bg_color #414559;
+@define-color popover_fg_color #c6d0f5;
+@define-color shade_color #51576d;
+@define-color scrollbar_outline_color #51576d;
+@define-color accent_color #ca9ee6;
+@define-color accent_bg_color #ca9ee6;
+@define-color accent_fg_color #303446;
+@define-color destructive_color #e78284;
+@define-color destructive_bg_color #e78284;
+@define-color destructive_fg_color #303446;
+@define-color error_bg_color #e78284;
+@define-color error_fg_color #303446;
